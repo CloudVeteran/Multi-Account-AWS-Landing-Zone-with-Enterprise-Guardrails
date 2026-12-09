@@ -37,7 +37,7 @@ Each member account is created with `role_name` `OrganizationAccountAccessRole`,
 - Amazon Inspector, AWS Config, or remediation automation
 - Workloads, networks, or IAM Identity Center
 
-The Security, Logging, and Audit accounts are accounts in the Security OU. Nothing in this repository deploys security tooling, log storage, or audit roles inside them.
+The Security, Logging, and Audit accounts are accounts in the Security OU. Nothing in this repository configures security tooling, log storage, or audit roles inside them.
 
 ## Accounts
 
